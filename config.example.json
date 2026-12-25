@@ -1,0 +1,106 @@
+{
+  "account": {
+    "display_name": "示例品牌投放账户（护眼个护）",
+    "partner_subaccount_keyword": "YOUR_SUBACCOUNT_NAME",
+    "vseller_id": "YOUR_VSELLER_ID"
+  },
+  "schedule": {
+    "benchmark_start_date": "2026-12-14",
+    "campaign_period": "today"
+  },
+  "browser": {
+    "channel": "chrome",
+    "user_data_dir": "./browser_profile",
+    "headless": false,
+    "timeout_ms": 30000
+  },
+  "industry_filters": {
+    "dimension": "商业类目",
+    "marketing_objective": "产品种草",
+    "optimization_goal": "点击量",
+    "platform": "聚光",
+    "ad_types": [
+      { "code": "f", "label": "信息流", "display": "信息流（f）" },
+      { "code": "s", "label": "搜索", "display": "搜索（s）" }
+    ]
+  },
+  "categories": [
+    {
+      "key": "steam_eye_mask",
+      "name": "蒸汽眼罩",
+      "search_keyword": "蒸汽眼罩",
+      "exact_path": ["医疗健康", "视力保健", "眼部护理", "蒸汽眼罩"],
+      "exclude_keywords": []
+    },
+    {
+      "key": "eye_patch",
+      "name": "眼贴",
+      "search_keyword": "润目贴/眼贴",
+      "exact_path": ["医疗健康", "视力保健", "眼部护理", "润目贴/眼贴"],
+      "exclude_keywords": []
+    },
+    {
+      "key": "eye_serum",
+      "name": "眼部精华",
+      "search_keyword": "眼部精华",
+      "exact_path": ["美妆个护", "美容护肤", "眼部护理", "眼部精华"],
+      "exclude_keywords": ["眼部精华油"]
+    },
+    {
+      "key": "eyelid_cleanser",
+      "name": "眼睑清洁用品",
+      "search_keyword": "眼睑清洁用品",
+      "exact_path": ["医疗健康", "视力保健", "眼部护理", "眼睑清洁用品"],
+      "exclude_keywords": []
+    },
+    {
+      "key": "eye_mask",
+      "name": "眼罩",
+      "search_keyword": "眼罩",
+      "exact_path": ["家居家装", "家居百货", "日常护理", "眼罩"],
+      "exclude_keywords": ["蒸汽眼罩"]
+    }
+  ],
+  "product_lines": [
+    {
+      "name": "蒸汽眼罩·经典款",
+      "category_key": "steam_eye_mask",
+      "campaign_keywords": ["蒸汽眼罩-经典", "蒸汽眼罩·经典款"]
+    },
+    {
+      "name": "蒸汽眼罩·草本舒缓款",
+      "category_key": "steam_eye_mask",
+      "campaign_keywords": ["蒸汽眼罩-草本", "蒸汽眼罩·草本舒缓款"]
+    },
+    {
+      "name": "蒸汽眼罩·联名限定款",
+      "category_key": "steam_eye_mask",
+      "campaign_keywords": ["蒸汽眼罩-联名", "蒸汽眼罩·联名限定款"]
+    },
+    {
+      "name": "护眼贴·叶黄素款",
+      "category_key": "eye_patch",
+      "campaign_keywords": ["护眼贴", "叶黄素眼贴"]
+    },
+    {
+      "name": "眼部精华",
+      "category_key": "eye_serum",
+      "campaign_keywords": ["眼部精华"]
+    },
+    {
+      "name": "温和洗眼液",
+      "category_key": "eyelid_cleanser",
+      "campaign_keywords": ["洗眼液"]
+    },
+    {
+      "name": "重力遮光眼罩",
+      "category_key": "eye_mask",
+      "campaign_keywords": ["重力眼罩", "遮光眼罩"]
+    }
+  ],
+  "report": {
+    "title_prefix": "品线当日大盘对照看板",
+    "show_benchmark_values": false,
+    "output_dir": "./output"
+  }
+}

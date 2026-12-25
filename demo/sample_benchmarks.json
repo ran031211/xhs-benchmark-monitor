@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "description": "脱敏行业大盘区间演示数据（模拟小红书合作伙伴平台竞价行业大盘，非真实投放数据）",
+    "start_date": "2026-12-14",
+    "end_date": "2026-12-25",
+    "data_updated_at": "2026-12-23"
+  },
+  "benchmarks": [
+    {
+      "category_key": "steam_eye_mask",
+      "category_name": "蒸汽眼罩",
+      "ad_type": "f",
+      "ctr": "8.20%~11.40%",
+      "cpc": "0.42~0.58",
+      "cpe": "12.50~22.00",
+      "cpti": "18.00~35.00"
+    },
+    {
+      "category_key": "steam_eye_mask",
+      "category_name": "蒸汽眼罩",
+      "ad_type": "s",
+      "ctr": "7.50%~10.80%",
+      "cpc": "0.48~0.66",
+      "cpe": "24.00~38.00",
+      "cpti": "2.60~4.20"
+    },
+    {
+      "category_key": "eye_patch",
+      "category_name": "眼贴",
+      "ad_type": "f",
+      "ctr": "7.80%~10.50%",
+      "cpc": "0.52~0.70",
+      "cpe": "5.20~11.80",
+      "cpti": "8.50~14.20"
+    },
+    {
+      "category_key": "eye_patch",
+      "category_name": "眼贴",
+      "ad_type": "s",
+      "ctr": "6.90%~9.60%",
+      "cpc": "0.55~0.75",
+      "cpe": "15.00~28.00",
+      "cpti": "3.10~5.40"
+    },
+    {
+      "category_key": "eye_serum",
+      "category_name": "眼部精华",
+      "ad_type": "f",
+      "ctr": "6.50%~9.20%",
+      "cpc": "0.60~0.85",
+      "cpe": "8.00~15.60",
+      "cpti": "9.00~16.50"
+    },
+    {
+      "category_key": "eye_serum",
+      "category_name": "眼部精华",
+      "ad_type": "s",
+      "ctr": "6.20%~8.80%",
+      "cpc": "0.68~0.95",
+      "cpe": "16.50~30.00",
+      "cpti": "6.20~11.80"
+    },
+    {
+      "category_key": "eyelid_cleanser",
+      "category_name": "眼睑清洁用品",
+      "ad_type": "f",
+      "ctr": "7.40%~10.20%",
+      "cpc": "0.40~0.56",
+      "cpe": "7.80~14.50",
+      "cpti": "6.50~11.20"
+    },
+    {
+      "category_key": "eyelid_cleanser",
+      "category_name": "眼睑清洁用品",
+      "ad_type": "s",
+      "ctr": "5.80%~8.10%",
+      "cpc": "0.82~1.12",
+      "cpe": "18.00~34.00",
+      "cpti": "2.40~4.00"
+    },
+    {
+      "category_key": "eye_mask",
+      "category_name": "眼罩",
+      "ad_type": "f",
+      "ctr": "9.80%~12.60%",
+      "cpc": "0.36~0.48",
+      "cpe": "9.50~18.00",
+      "cpti": "6.80~10.50"
+    },
+    {
+      "category_key": "eye_mask",
+      "category_name": "眼罩",
+      "ad_type": "s",
+      "ctr": "7.20%~9.50%",
+      "cpc": "0.50~0.68",
+      "cpe": "14.00~26.00",
+      "cpti": "3.00~5.00"
+    }
+  ]
+}

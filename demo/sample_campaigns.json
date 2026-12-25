@@ -1,0 +1,141 @@
+{
+  "meta": {
+    "description": "脱敏聚光当日广告组演示数据（构造示例，覆盖优于大盘/劣于大盘/区间内/0互动防误判/待上线品线）",
+    "campaign_date": "2026-12-25",
+    "updated_at": "14:46"
+  },
+  "campaigns": [
+    {
+      "product_line": "蒸汽眼罩·经典款",
+      "ad_type": "f",
+      "ctr": 7.48,
+      "cpc": 0.62,
+      "cpe": 11.40,
+      "cpti": 42.15,
+      "clicks": 382,
+      "interactions": 21,
+      "deep_seeding_users": 6
+    },
+    {
+      "product_line": "蒸汽眼罩·经典款",
+      "ad_type": "s",
+      "ctr": 11.92,
+      "cpc": 0.54,
+      "cpe": 31.20,
+      "cpti": 4.85,
+      "clicks": 265,
+      "interactions": 5,
+      "deep_seeding_users": 30
+    },
+    {
+      "product_line": "蒸汽眼罩·草本舒缓款",
+      "ad_type": "f",
+      "ctr": 10.35,
+      "cpc": 0.64,
+      "cpe": 8.95,
+      "cpti": 24.60,
+      "clicks": 410,
+      "interactions": 29,
+      "deep_seeding_users": 11
+    },
+    {
+      "product_line": "蒸汽眼罩·草本舒缓款",
+      "ad_type": "s",
+      "ctr": 6.84,
+      "cpc": 0.57,
+      "cpe": 21.80,
+      "cpti": 2.35,
+      "clicks": 198,
+      "interactions": 6,
+      "deep_seeding_users": 48
+    },
+    {
+      "product_line": "护眼贴·叶黄素款",
+      "ad_type": "f",
+      "ctr": 11.86,
+      "cpc": 0.46,
+      "cpe": 4.15,
+      "cpti": 15.90,
+      "clicks": 520,
+      "interactions": 58,
+      "deep_seeding_users": 15
+    },
+    {
+      "product_line": "护眼贴·叶黄素款",
+      "ad_type": "s",
+      "ctr": 7.90,
+      "cpc": 0.61,
+      "cpe": 0.0,
+      "cpti": 5.82,
+      "clicks": 114,
+      "interactions": 0,
+      "deep_seeding_users": 12
+    },
+    {
+      "product_line": "眼部精华",
+      "ad_type": "f",
+      "ctr": 10.24,
+      "cpc": 0.53,
+      "cpe": 6.95,
+      "cpti": 8.10,
+      "clicks": 445,
+      "interactions": 34,
+      "deep_seeding_users": 29
+    },
+    {
+      "product_line": "眼部精华",
+      "ad_type": "s",
+      "ctr": 9.75,
+      "cpc": 0.62,
+      "cpe": 0.0,
+      "cpti": 13.40,
+      "clicks": 162,
+      "interactions": 0,
+      "deep_seeding_users": 8
+    },
+    {
+      "product_line": "温和洗眼液",
+      "ad_type": "f",
+      "ctr": 11.15,
+      "cpc": 0.45,
+      "cpe": 6.40,
+      "cpti": 12.10,
+      "clicks": 330,
+      "interactions": 23,
+      "deep_seeding_users": 12
+    },
+    {
+      "product_line": "温和洗眼液",
+      "ad_type": "s",
+      "ctr": 8.65,
+      "cpc": 0.78,
+      "cpe": 39.50,
+      "cpti": 3.15,
+      "clicks": 210,
+      "interactions": 4,
+      "deep_seeding_users": 52
+    },
+    {
+      "product_line": "重力遮光眼罩",
+      "ad_type": "f",
+      "ctr": 9.10,
+      "cpc": 0.52,
+      "cpe": 8.60,
+      "cpti": 11.40,
+      "clicks": 295,
+      "interactions": 18,
+      "deep_seeding_users": 14
+    },
+    {
+      "product_line": "重力遮光眼罩",
+      "ad_type": "s",
+      "ctr": 10.20,
+      "cpc": 0.44,
+      "cpe": 11.80,
+      "cpti": 3.75,
+      "clicks": 248,
+      "interactions": 9,
+      "deep_seeding_users": 29
+    }
+  ]
+}

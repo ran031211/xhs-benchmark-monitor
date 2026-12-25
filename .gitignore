@@ -1,0 +1,32 @@
+# Browser profile & session cookies (NEVER commit)
+browser_profile/
+*.cookie
+*.cookies
+storage_state.json
+
+# Local runtime config with real account IDs (use config.example.json as template)
+config.json
+.env
+.env.*
+
+# Runtime exports, snapshots & generated reports
+data/
+output/
+logs/
+*.log
+*.png
+!docs/preview-dashboard.png
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

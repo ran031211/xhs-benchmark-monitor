@@ -1,0 +1,6 @@
+# Core benchmark comparison engine & HTML renderer use Python standard library only.
+# Install Playwright for live browser automation (--live / --login):
+playwright>=1.48.0
+
+# Optional test runner (tests also work with built-in `python -m unittest`):
+pytest>=8.0.0
