@@ -20,8 +20,18 @@
     "optimization_goal": "点击量",
     "platform": "聚光",
     "ad_types": [
-      { "code": "f", "label": "信息流", "display": "信息流（f）" },
-      { "code": "s", "label": "搜索", "display": "搜索（s）" }
+      {
+        "code": "f",
+        "label": "信息流",
+        "display": "信息流（f）",
+        "optimization_goals": ["点击量", "互动量"]
+      },
+      {
+        "code": "s",
+        "label": "搜索",
+        "display": "搜索（s）",
+        "optimization_goals": ["点击量"]
+      }
     ]
   },
   "categories": [

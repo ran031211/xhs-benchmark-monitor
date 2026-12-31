@@ -13,6 +13,7 @@ from src.benchmark_engine import (
     parse_numeric_metric,
 )
 from src.config_loader import load_config
+from src.fetcher.industry_fetcher import resolve_optimization_goals
 from src.fetcher.juguang_fetcher import infer_ad_type_from_name, match_product_line
 from src.models import CampaignMetric, IndustryBenchmark, MetricRange
 from src.report_renderer import render_html_report
@@ -136,6 +137,25 @@ class BenchmarkEngineTests(unittest.TestCase):
             payload = json.loads(json_files[0].read_text(encoding="utf-8"))
             self.assertEqual(payload["summary"]["evaluated_rows"], 12)
             self.assertEqual(payload["summary"]["missing_lines"], 1)
+
+    def test_resolve_optimization_goals_by_ad_type(self) -> None:
+        cfg = load_config("config.example.json")
+        filters_cfg = cfg["industry_filters"]
+        ad_types = {item["code"]: item for item in filters_cfg["ad_types"]}
+
+        self.assertEqual(
+            resolve_optimization_goals(filters_cfg, ad_types["f"]),
+            ["点击量", "互动量"],
+        )
+        self.assertEqual(
+            resolve_optimization_goals(filters_cfg, ad_types["s"]),
+            ["点击量"],
+        )
+        # Fallback to top-level optimization_goal when ad_type omits optimization_goals
+        self.assertEqual(
+            resolve_optimization_goals({"optimization_goal": "点击量"}, {"code": "s", "label": "搜索"}),
+            ["点击量"],
+        )
 
 
 if __name__ == "__main__":

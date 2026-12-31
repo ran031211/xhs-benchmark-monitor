@@ -55,11 +55,34 @@ def _select_commercial_category(page: Any, category_cfg: Dict[str, Any]) -> None
     page.wait_for_timeout(1200)
 
 
-def _apply_conversion_filters(page: Any, filters_cfg: Dict[str, Any], ad_type_label: str) -> None:
-    """Apply fixed lower-section filters and switch single ad type (信息流 / 搜索)."""
+def resolve_optimization_goals(
+    filters_cfg: Dict[str, Any],
+    ad_type_cfg: Dict[str, Any],
+) -> List[str]:
+    """Resolve one or more optimization goals for an ad type (e.g. 信息流 -> 点击量+互动量, 搜索 -> 点击量)."""
+    raw = (
+        ad_type_cfg.get("optimization_goals")
+        or ad_type_cfg.get("optimization_goal")
+        or filters_cfg.get("optimization_goals")
+        or filters_cfg.get("optimization_goal")
+        or "点击量"
+    )
+    if isinstance(raw, str):
+        goals = [raw.strip()] if raw.strip() else []
+    else:
+        goals = [str(item).strip() for item in raw if str(item).strip()]
+    return goals or ["点击量"]
+
+
+def _apply_conversion_filters(
+    page: Any,
+    filters_cfg: Dict[str, Any],
+    ad_type_cfg: Dict[str, Any],
+) -> None:
+    """Apply lower-section filters and switch ad type with per-type optimization goals."""
     section = page.locator("text=行业转化&成本分析").locator("..")
 
-    def _pick_dropdown(label: str, value: str, *, clear_existing: bool = False) -> None:
+    def _pick_dropdown(label: str, values: List[str], *, clear_existing: bool = False) -> None:
         field = section.locator(f"text={label}").locator("..").first
         field.click()
         page.wait_for_timeout(300)
@@ -68,13 +91,15 @@ def _apply_conversion_filters(page: Any, filters_cfg: Dict[str, Any], ad_type_la
             for i in range(clear_icons.count()):
                 clear_icons.nth(i).click()
                 page.wait_for_timeout(150)
-        page.get_by_text(value, exact=True).last.click()
-        page.wait_for_timeout(300)
+        for value in values:
+            page.get_by_text(value, exact=True).last.click()
+            page.wait_for_timeout(250)
 
-    _pick_dropdown("营销目的", filters_cfg["marketing_objective"])
-    _pick_dropdown("推广目标", filters_cfg["optimization_goal"])
-    _pick_dropdown("投放平台", filters_cfg["platform"])
-    _pick_dropdown("广告类型", ad_type_label, clear_existing=True)
+    optimization_goals = resolve_optimization_goals(filters_cfg, ad_type_cfg)
+    _pick_dropdown("营销目的", [filters_cfg["marketing_objective"]])
+    _pick_dropdown("推广目标", optimization_goals, clear_existing=True)
+    _pick_dropdown("投放平台", [filters_cfg["platform"]])
+    _pick_dropdown("广告类型", [ad_type_cfg["label"]], clear_existing=True)
 
     # Trigger lower-section query
     page.get_by_role("button", name="查询").last.click()
@@ -133,7 +158,7 @@ def fetch_industry_benchmarks(
         _select_commercial_category(page, cat_cfg)
         for ad_type_cfg in filters_cfg["ad_types"]:
             ad_code: AdTypeCode = ad_type_cfg["code"]
-            _apply_conversion_filters(page, filters_cfg, ad_type_cfg["label"])
+            _apply_conversion_filters(page, filters_cfg, ad_type_cfg)
             raw_metrics = _parse_category_table_row(page, cat_cfg["exact_path"])
             results.append(
                 IndustryBenchmark(
